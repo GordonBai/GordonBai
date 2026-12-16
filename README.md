@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/GordonBai/vibesync">VibeSync</a> &nbsp;·&nbsp;
-  <a href="https://github.com/GordonBai/price-action-observer">Price Action Lens</a> &nbsp;·&nbsp;
-  <a href="https://github.com/GordonBai/IEOR4576-Final-Project-Code-Replication">Network Momentum</a>
+  <a href="https://github.com/GordonBai/vibesync">VibeSync</a> ·
+  <a href="https://github.com/GordonBai/price-action-observer" title="Price Action Lens">Price&nbsp;Action</a> ·
+  <a href="https://github.com/GordonBai/IEOR4576-Final-Project-Code-Replication" title="Network Momentum">Momentum</a>
 </p>
